@@ -13,7 +13,6 @@
 
 # 安装
 
-> **Note**
 > 此处假设您已预先安装 `PagerMaid-Pyro`
 
 `,apt install pmcaptcha`
