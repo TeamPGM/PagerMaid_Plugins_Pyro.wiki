@@ -494,15 +494,29 @@
 
 # 验证方式
 
-## 计算
-
-![image](https://user-images.githubusercontent.com/100821827/177062976-bcdf3977-216c-436b-be77-e472cc822e36.png)
-
-## 贴纸
-
-![image](https://user-images.githubusercontent.com/100821827/177063193-e5e6577a-b40b-49b8-a03a-bf5d7a4ca0d8.png)
+<table>
+  <tr>
+    <th>计算</th>
+    <th>贴纸</th>
+  </tr>
+  <tr>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177062976-bcdf3977-216c-436b-be77-e472cc822e36.png"/></th>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177063193-e5e6577a-b40b-49b8-a03a-bf5d7a4ca0d8.png"/></th>
+  </tr>
+</table>
 
 ## 图片辨识
 
-![image](https://user-images.githubusercontent.com/100821827/177063234-d5ccd1b2-19ca-4d32-b03e-a67ba75c0511.png)
-![image](https://user-images.githubusercontent.com/100821827/177063247-2b7c76b1-5bae-4f47-850f-f30a8ce19497.png)
+<table>
+  <tr>
+    <th>reCAPTCHA</th>
+    <th>FunCaptcha (GitHub)</th>
+    <th>FunCaptcha (Original)</th>
+  </tr>
+  <tr>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177063382-b69287cc-829a-49f5-bb0c-fde720618fe2.png"/></th>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177063247-2b7c76b1-5bae-4f47-850f-f30a8ce19497.png"/></th>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177063364-01074001-afb0-47e9-a479-13b9bfc32542.png"/></th>
+  </tr>
+</table>
+
