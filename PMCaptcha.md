@@ -25,7 +25,7 @@
 
 # 指令列表
 
-> 此为自动生成列表
+> 此为自动生成列表，版本 v2.12
 
 <details>
 <summary>pmcaptcha · 查询当前用户的验证状态</summary>
