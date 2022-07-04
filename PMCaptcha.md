@@ -26,7 +26,7 @@
 
 # 指令列表
 
-> 此为自动生成列表，版本 v2.12
+> 此为自动生成列表
 
 [点击 PMCaptcha Commands 进行跳转](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro/wiki/PMCaptcha-Commands)
 
