@@ -62,4 +62,6 @@
 
 ## 轰炸防御
 
-[点击跳转到 #43](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro/issues/43#issue-1294634537)
+[演示视频 #43](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro/issues/43#issue-1294634537)
+
+![image](https://user-images.githubusercontent.com/100821827/177393245-cc2b8666-49ba-4c21-8127-fc8443910945.png)
