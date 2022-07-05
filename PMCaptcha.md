@@ -41,10 +41,12 @@
   <tr>
     <th>计算</th>
     <th>贴纸</th>
+    <th>图片辨识</th>
   </tr>
   <tr>
     <th><img src="https://user-images.githubusercontent.com/100821827/177062976-bcdf3977-216c-436b-be77-e472cc822e36.png"/></th>
     <th><img src="https://user-images.githubusercontent.com/100821827/177063193-e5e6577a-b40b-49b8-a03a-bf5d7a4ca0d8.png"/></th>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177394167-be7b35c5-cd8c-4316-a973-09149d7e4f46.png"/></th>
   </tr>
 </table>
 
@@ -62,6 +64,7 @@
     <th><img src="https://user-images.githubusercontent.com/100821827/177063364-01074001-afb0-47e9-a479-13b9bfc32542.png"/></th>
   </tr>
 </table>
+
 
 ## 轰炸防御
 
