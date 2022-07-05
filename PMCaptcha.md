@@ -32,7 +32,7 @@
 
 > 此为自动生成列表
 
-[点击 PMCaptcha Commands 进行跳转](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro/wiki/PMCaptcha-Commands)
+[点击进行跳转](https://github.com/TeamPGM/PagerMaid_Plugins_Pyro/wiki/PMCaptcha-%E6%8C%87%E4%BB%A4%E5%88%97%E8%A1%A8)
 
 # 验证方式
 
