@@ -1,4 +1,4 @@
-版本： v2.17
+版本: v2.2
 
 <details>
 <summary>pmcaptcha · 查询当前用户的验证状态</summary>
@@ -13,13 +13,13 @@
 ---
 </details>
 <details>
-<summary>version · 查看 PMCaptcha 当前版本</summary>
+<summary>version · 查看 <code>PMCaptcha</code> 当前版本</summary>
 
 >
 
 用法：<code>,pmcaptcha version</code>
 
-查看 PMCaptcha 当前版本
+查看 <code>PMCaptcha</code> 当前版本
 
 
 别名/快捷命令: <code>v</code>, <code>ver</code>
@@ -207,13 +207,13 @@
 ---
 </details>
 <details>
-<summary>disable_pm [toggle] · 启用 / 禁止陌生人私聊，默认为 <code>N</code> （允许私聊）</summary>
+<summary>disable_pm [toggle] · 启用 / 禁止陌生人私聊，默认为 <code>关闭</code> （允许私聊）</summary>
 
 >
 
 用法：<code>,pmcaptcha disable_pm [toggle]</code>
 
-启用 / 禁止陌生人私聊，默认为 <code>N</code> （允许私聊）
+启用 / 禁止陌生人私聊，默认为 <code>关闭</code> （允许私聊）
 
 此功能会放行联系人和白名单(<i>已通过验证</i>)用户
 
@@ -247,13 +247,13 @@
 ---
 </details>
 <details>
-<summary>action [action] · 选择验证失败的处理方式，默认为 <code>none</code></summary>
+<summary>action [action] · 选择验证失败的处理方式，默认为 <code>封禁</code></summary>
 
 >
 
 用法：<code>,pmcaptcha action [action]</code>
 
-选择验证失败的处理方式，默认为 <code>none</code>
+选择验证失败的处理方式，默认为 <code>封禁</code>
 
 处理方式如下：
 
@@ -273,13 +273,13 @@
 ---
 </details>
 <details>
-<summary>report [toggle] · 选择验证失败后是否举报该用户，默认为 <code>N</code></summary>
+<summary>report [toggle] · 选择验证失败后是否举报该用户，默认为 <code>开启</code></summary>
 
 >
 
 用法：<code>,pmcaptcha report [toggle]</code>
 
-选择验证失败后是否举报该用户，默认为 <code>N</code>
+选择验证失败后是否举报该用户，默认为 <code>开启</code>
 
 
 参数:
@@ -289,13 +289,13 @@
 ---
 </details>
 <details>
-<summary>premium [action] · 选择对 <b>Premium</b> 用户的操作，默认为 <code>none</code></summary>
+<summary>premium [action] · 选择对 <b>Premium</b> 用户的操作，默认为 <code>不执行任何操作</code></summary>
 
 >
 
 用法：<code>,pmcaptcha premium [action]</code>
 
-选择对 <b>Premium</b> 用户的操作，默认为 <code>none</code>
+选择对 <b>Premium</b> 用户的操作，默认为 <code>不执行任何操作</code>
 
 处理方式如下：
 
@@ -361,13 +361,13 @@
 ---
 </details>
 <details>
-<summary>initiative [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>N</code></summary>
+<summary>initiative [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code></summary>
 
 >
 
 用法：<code>,pmcaptcha initiative [toggle]</code>
 
-设置对主动进行对话的用户添加白名单，默认为 <code>N</code>
+设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code>
 
 
 参数:
@@ -377,13 +377,13 @@
 ---
 </details>
 <details>
-<summary>silent [toggle] · 减少信息发送，默认为 <code>N</code></summary>
+<summary>silent [toggle] · 减少信息发送，默认为 <code>关闭</code></summary>
 
 >
 
 用法：<code>,pmcaptcha silent [toggle]</code>
 
-减少信息发送，默认为 <code>N</code>
+减少信息发送，默认为 <code>关闭</code>
 
 开启后，封禁、验证成功提示（包括欢迎信息）信息将不会发送
 
@@ -399,13 +399,13 @@
 ---
 </details>
 <details>
-<summary>flood [limit] · 设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>50</code> 人</summary>
+<summary>flood [limit] · 设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>5</code> 人</summary>
 
 >
 
 用法：<code>,pmcaptcha flood [limit]</code>
 
-设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>50</code> 人
+设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>5</code> 人
 
 此机制会在用户被轰炸时启用，持续 <code>5</code> 分钟，假如有用户继续进行私聊计时将会重置
 
@@ -451,7 +451,7 @@
 
 设置是否在轰炸时启用“转移用户名到临时频道”机制（如有用户名）
 
-将此机制分开出来的原因是此功能有可能会被抢注用户名<i>(虽然经测试临时取消用户名并不会出现此问题)</i>
+将此机制分开出来的原因是此功能有可能会被抢注用户名<i>(虽然经测试并不会出现此问题)</i>
 
 但为了万一依然分开出来作为一个选项了
 
@@ -466,6 +466,10 @@
 - （如设置失败）恢复用户名，删除频道
 
 
+
+注意：<b>请预留足够的公开群用户名设置额度，否则将不会设置成功，但同时用户名也不会被清空</b>
+
+
 参数:
 
 (<i>可选</i> ) <code>toggle</code> - 开关 (y / n)
@@ -475,17 +479,19 @@
 ---
 </details>
 <details>
-<summary>flood_act [action] · 设置轰炸结束后进行的处理方式，默认为 <code>none</code></summary>
+<summary>flood_act [action] · 设置轰炸结束后进行的处理方式，默认为 <code>删除并举报所有轰炸的用户</code></summary>
 
 >
 
 用法：<code>,pmcaptcha flood_act [action]</code>
 
-设置轰炸结束后进行的处理方式，默认为 <code>none</code>
+设置轰炸结束后进行的处理方式，默认为 <code>删除并举报所有轰炸的用户</code>
 
 可用的处理方式如下：
 
-- <code>asis</code> | 与验证失败的处理方式一致，但不会进行验证失败通知
+- <code>asis</code> | 与验证失败的处理方式一致，但不会进行验证失败通知以及发送<code>log</code>记录
+
+- <code>delete</code> | 删除并举报所有轰炸的用户（速度最快）
 
 - <code>captcha</code> | 对每个用户进行 <code>CAPTCHA</code> 挑战
 
@@ -533,6 +539,10 @@
 
 - <code>me</code> | 机器人用户（自己）
 
+- global 数值 (例如: <code>curr_captcha</code>, <code>the_order</code> 等)
+
+- 注意，可以调用 await 函数
+
 
 
 范例：
@@ -543,7 +553,7 @@
 
 解释：
 
-当文字为“BYPASS”时，认为是白名单用户，不继续执行规则
+当对方发送的文字为“BYPASS”时，不继续执行规则
 
 
 参数:
@@ -561,7 +571,7 @@
 
 查看或设置是否允许 <code>PMCaptcha</code> 收集验证错误相关信息以帮助改进
 
-默认为 <code>Y</code>，收集的信息包括被验证者的信息以及未通过验证的信息记录
+默认为 <code>开启</code>，收集的信息包括被验证者的信息以及未通过验证的信息记录
 
 
 参数:
@@ -573,13 +583,13 @@
 ---
 </details>
 <details>
-<summary>change_type [type] · 切换验证码类型，默认为 <code>math</code></summary>
+<summary>change_type [type] · 切换验证码类型，默认为 <code>计算验证</code></summary>
 
 >
 
 用法：<code>,pmcaptcha change_type [type]</code>
 
-切换验证码类型，默认为 <code>math</code>
+切换验证码类型，默认为 <code>计算验证</code>
 
 验证码类型如下：
 
@@ -617,13 +627,13 @@
 ---
 </details>
 <details>
-<summary>change_img_type [type] · 切换图像辨识使用接口，默认为 <code>func</code></summary>
+<summary>change_img_type [type] · 切换图像辨识使用接口，默认为 <code>funCaptcha</code></summary>
 
 >
 
 用法：<code>,pmcaptcha change_img_type [type]</code>
 
-切换图像辨识使用接口，默认为 <code>func</code>
+切换图像辨识使用接口，默认为 <code>funCaptcha</code>
 
 目前可用的接口：
 
