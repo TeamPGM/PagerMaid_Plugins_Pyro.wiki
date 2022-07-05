@@ -45,13 +45,13 @@
 ---
 </details>
 <details>
-<summary>check [id] · 查询指定用户验证状态，如未指定为当前私聊用户 ID</summary>
+<summary>check [id] · 查询指定用户验证状态，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
 用法：<code>,pmcaptcha check [id]</code>
 
-查询指定用户验证状态，如未指定为当前私聊用户 ID
+查询指定用户验证状态，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID
 
 
 参数:
@@ -61,13 +61,13 @@
 ---
 </details>
 <details>
-<summary>add [id] · 将 ID 加入已验证，如未指定为当前私聊用户 ID</summary>
+<summary>add [id] · 将 ID 加入已验证，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
 用法：<code>,pmcaptcha add [id]</code>
 
-将 ID 加入已验证，如未指定为当前私聊用户 ID
+将 ID 加入已验证，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID
 
 
 参数:
@@ -77,13 +77,13 @@
 ---
 </details>
 <details>
-<summary>delete [id] · 移除 ID 验证记录，如未指定为当前私聊用户 ID</summary>
+<summary>delete [id] · 移除 ID 验证记录，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
 用法：<code>,pmcaptcha delete [id]</code>
 
-移除 ID 验证记录，如未指定为当前私聊用户 ID
+移除 ID 验证记录，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID
 
 
 参数:
@@ -102,6 +102,8 @@
 用法：<code>,pmcaptcha unstuck [id]</code>
 
 解除一个用户的验证状态，通常用于解除卡死的验证状态
+
+使用：对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID
 
 
 参数:
@@ -349,7 +351,7 @@
 
 
 
-<b>请注意，由于 Telegram 内部限制，信息获取有可能会不完整，请不要设置过大的数值</b>
+<b>请注意，由于 <code>Telegram</code> 内部限制，数值过大会导致程序缓慢，请不要设置过大的数值</b>
 
 
 参数:
@@ -425,7 +427,9 @@
 
 轰炸结束后，如果用户名已转移到频道上，将恢复用户名，并删除频道
 
-并对记录收集机器人发送轰炸的<code>用户数量</code>、<code>轰炸开始时间</code>、<code>轰炸结束时间</code>、<code>轰炸时长</code>（由于不存在隐私问题，此操作为强制性）
+并对记录收集机器人发送轰炸的<code>用户数量</code>、<code>轰炸开始时间</code>、<code>轰炸结束时间</code>、<code>轰炸时长</code>
+
+<i>（由于不存在隐私问题，此操作为强制性）</i>
 
 
 
@@ -453,7 +457,7 @@
 
 将此机制分开出来的原因是此功能有可能会被抢注用户名<i>(虽然经测试并不会出现此问题)</i>
 
-但为了万一依然分开出来作为一个选项了
+但为了以防万一依然分开出来作为一个选项了
 
 
 
@@ -468,6 +472,8 @@
 
 
 注意：<b>请预留足够的公开群用户名设置额度，否则将不会设置成功，但同时用户名也不会被清空</b>
+
+<i>（操作失败虽然会有 log 提醒，但请不要过度依赖 log）</i>
 
 
 参数:
@@ -507,13 +513,13 @@
 ---
 </details>
 <details>
-<summary>custom_rule &lt;rule&gt; · 用户自定义过滤规则，返回<code>True</code>为白名单，否则继续执行下面的规则</summary>
+<summary>custom_rule &lt;rule&gt; · 用户自定义过滤规则，规则返回<code>True</code>为白名单，否则继续执行下面的规则</summary>
 
 >
 
 用法：<code>,pmcaptcha custom_rule &lt;rule&gt;</code>
 
-用户自定义过滤规则，返回<code>True</code>为白名单，否则继续执行下面的规则
+用户自定义过滤规则，规则返回<code>True</code>为白名单，否则继续执行下面的规则
 
 使用 <code>,pmcaptcha custom_rule -c</code> 可删除规则
 
@@ -541,13 +547,13 @@
 
 - global 数值 (例如: <code>curr_captcha</code>, <code>the_order</code> 等)
 
-- 注意，可以调用 await 函数
+- 注意，可以调用 <code>await 函数</code>
 
 
 
 范例：
 
-<code>text == "BYPASS"</code>
+<code class="language-python">text == "BYPASS"</code>
 
 
 
@@ -597,7 +603,7 @@
 
 - <code>img</code> | 图像辨识验证
 
-- <code>sticker</code> | 贴纸验证（发送贴纸即可）
+- <code>sticker</code> | 贴纸验证
 
 
 
