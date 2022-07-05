@@ -60,8 +60,8 @@
   </tr>
   <tr>
     <th><img src="https://user-images.githubusercontent.com/100821827/177063382-b69287cc-829a-49f5-bb0c-fde720618fe2.png"/></th>
-    <th><img src="https://user-images.githubusercontent.com/100821827/177063247-2b7c76b1-5bae-4f47-850f-f30a8ce19497.png"/></th>
     <th><img src="https://user-images.githubusercontent.com/100821827/177063364-01074001-afb0-47e9-a479-13b9bfc32542.png"/></th>
+    <th><img src="https://user-images.githubusercontent.com/100821827/177063247-2b7c76b1-5bae-4f47-850f-f30a8ce19497.png"/></th>
   </tr>
 </table>
 
