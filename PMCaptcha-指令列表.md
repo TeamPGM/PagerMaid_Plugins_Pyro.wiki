@@ -1,7 +1,7 @@
 版本: v2.2
 
 <details>
-<summary>pmcaptcha · 查询当前用户的验证状态</summary>
+<summary><code>pmcaptcha</code> · 查询当前用户的验证状态</summary>
 
 >
 
@@ -13,7 +13,7 @@
 ---
 </details>
 <details>
-<summary>version · 查看 <code>PMCaptcha</code> 当前版本</summary>
+<summary><code>version</code> · 查看 <code>PMCaptcha</code> 当前版本</summary>
 
 >
 
@@ -27,7 +27,7 @@
 ---
 </details>
 <details>
-<summary>help [command] · 显示指令帮助信息，使用 <code>,{cmd_name} search [搜索内容]</code> 进行文档、指令(和别名)搜索</summary>
+<summary><code>help</code> [command] · 显示指令帮助信息，使用 <code>,{cmd_name} search [搜索内容]</code> 进行文档、指令(和别名)搜索</summary>
 
 >
 
@@ -45,7 +45,7 @@
 ---
 </details>
 <details>
-<summary>check [id] · 查询指定用户验证状态，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
+<summary><code>check</code> [id] · 查询指定用户验证状态，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
@@ -61,7 +61,7 @@
 ---
 </details>
 <details>
-<summary>add [id] · 将 ID 加入已验证，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
+<summary><code>add</code> [id] · 将 ID 加入已验证，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
@@ -77,7 +77,7 @@
 ---
 </details>
 <details>
-<summary>delete [id] · 移除 ID 验证记录，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
+<summary><code>delete</code> [id] · 移除 ID 验证记录，对该信息回复或者输入用户 ID，如未指定为当前私聊用户 ID</summary>
 
 >
 
@@ -95,7 +95,7 @@
 ---
 </details>
 <details>
-<summary>unstuck [id] · 解除一个用户的验证状态，通常用于解除卡死的验证状态</summary>
+<summary><code>unstuck</code> [id] · 解除一个用户的验证状态，通常用于解除卡死的验证状态</summary>
 
 >
 
@@ -113,7 +113,7 @@
 ---
 </details>
 <details>
-<summary>welcome [message] · 查看或设置验证通过时发送的消息</summary>
+<summary><code>welcome</code> [message] · 查看或设置验证通过时发送的消息</summary>
 
 >
 
@@ -133,7 +133,7 @@
 ---
 </details>
 <details>
-<summary>whitelist [array] · 查看或设置关键词白名单列表（英文逗号分隔）</summary>
+<summary><code>whitelist</code> [array] · 查看或设置关键词白名单列表（英文逗号分隔）</summary>
 
 >
 
@@ -153,7 +153,7 @@
 ---
 </details>
 <details>
-<summary>blacklist [array] · 查看或设置关键词黑名单列表 (英文逗号分隔)</summary>
+<summary><code>blacklist</code> [array] · 查看或设置关键词黑名单列表 (英文逗号分隔)</summary>
 
 >
 
@@ -173,7 +173,7 @@
 ---
 </details>
 <details>
-<summary>timeout [seconds] · 查看或设置超时时间，默认为 <code>30</code> 秒、图像模式为 <code>5</code> 分钟</summary>
+<summary><code>timeout</code> [seconds] · 查看或设置超时时间，默认为 <code>30</code> 秒、图像模式为 <code>5</code> 分钟</summary>
 
 >
 
@@ -209,7 +209,7 @@
 ---
 </details>
 <details>
-<summary>disable_pm [toggle] · 启用 / 禁止陌生人私聊，默认为 <code>关闭</code> （允许私聊）</summary>
+<summary><code>disable_pm</code> [toggle] · 启用 / 禁止陌生人私聊，默认为 <code>关闭</code> （允许私聊）</summary>
 
 >
 
@@ -231,7 +231,7 @@
 ---
 </details>
 <details>
-<summary>stats [arg] · 查看验证统计</summary>
+<summary><code>stats</code> [arg] · 查看验证统计</summary>
 
 >
 
@@ -249,7 +249,7 @@
 ---
 </details>
 <details>
-<summary>action [action] · 选择验证失败的处理方式，默认为 <code>封禁</code></summary>
+<summary><code>action</code> [action] · 选择验证失败的处理方式，默认为 <code>封禁</code></summary>
 
 >
 
@@ -275,7 +275,7 @@
 ---
 </details>
 <details>
-<summary>report [toggle] · 选择验证失败后是否举报该用户，默认为 <code>开启</code></summary>
+<summary><code>report</code> [toggle] · 选择验证失败后是否举报该用户，默认为 <code>开启</code></summary>
 
 >
 
@@ -291,7 +291,7 @@
 ---
 </details>
 <details>
-<summary>premium [action] · 选择对 <b>Premium</b> 用户的操作，默认为 <code>不执行任何操作</code></summary>
+<summary><code>premium</code> [action] · 选择对 <b>Premium</b> 用户的操作，默认为 <code>不执行任何操作</code></summary>
 
 >
 
@@ -319,7 +319,7 @@
 ---
 </details>
 <details>
-<summary>groups_in_common [count] · 设置是否对拥有一定数量的共同群的用户添加白名单</summary>
+<summary><code>groups_in_common</code> [count] · 设置是否对拥有一定数量的共同群的用户添加白名单</summary>
 
 >
 
@@ -339,7 +339,7 @@
 ---
 </details>
 <details>
-<summary>chat_history [count] · 设置对拥有一定数量的聊天记录的用户添加白名单（触发验证的信息不计算在内）</summary>
+<summary><code>chat_history</code> [count] · 设置对拥有一定数量的聊天记录的用户添加白名单（触发验证的信息不计算在内）</summary>
 
 >
 
@@ -363,7 +363,7 @@
 ---
 </details>
 <details>
-<summary>initiative [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code></summary>
+<summary><code>initiative</code> [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code></summary>
 
 >
 
@@ -379,7 +379,7 @@
 ---
 </details>
 <details>
-<summary>silent [toggle] · 减少信息发送，默认为 <code>关闭</code></summary>
+<summary><code>silent</code> [toggle] · 减少信息发送，默认为 <code>关闭</code></summary>
 
 >
 
@@ -401,7 +401,7 @@
 ---
 </details>
 <details>
-<summary>flood [limit] · 设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>5</code> 人</summary>
+<summary><code>flood</code> [limit] · 设置一分钟内超过 <code>n</code> 人开启轰炸检测机制，默认为 <code>5</code> 人</summary>
 
 >
 
@@ -447,7 +447,7 @@
 ---
 </details>
 <details>
-<summary>flood_username [toggle] · 设置是否在轰炸时启用“转移用户名到临时频道”机制（如有用户名）</summary>
+<summary><code>flood_username</code> [toggle] · 设置是否在轰炸时启用“转移用户名到临时频道”机制（如有用户名）</summary>
 
 >
 
@@ -485,7 +485,7 @@
 ---
 </details>
 <details>
-<summary>flood_act [action] · 设置轰炸结束后进行的处理方式，默认为 <code>删除并举报所有轰炸的用户</code></summary>
+<summary><code>flood_act</code> [action] · 设置轰炸结束后进行的处理方式，默认为 <code>删除并举报所有轰炸的用户</code></summary>
 
 >
 
@@ -513,7 +513,7 @@
 ---
 </details>
 <details>
-<summary>custom_rule &lt;rule&gt; · 用户自定义过滤规则，规则返回<code>True</code>为白名单，否则继续执行下面的规则</summary>
+<summary><code>custom_rule</code> &lt;rule&gt; · 用户自定义过滤规则，规则返回<code>True</code>为白名单，否则继续执行下面的规则</summary>
 
 >
 
@@ -569,7 +569,7 @@
 ---
 </details>
 <details>
-<summary>collect_logs [toggle] · 查看或设置是否允许 <code>PMCaptcha</code> 收集验证错误相关信息以帮助改进</summary>
+<summary><code>collect_logs</code> [toggle] · 查看或设置是否允许 <code>PMCaptcha</code> 收集验证错误相关信息以帮助改进</summary>
 
 >
 
@@ -589,7 +589,7 @@
 ---
 </details>
 <details>
-<summary>change_type [type] · 切换验证码类型，默认为 <code>计算验证</code></summary>
+<summary><code>change_type</code> [type] · 切换验证码类型，默认为 <code>计算验证</code></summary>
 
 >
 
@@ -619,7 +619,7 @@
 ---
 </details>
 <details>
-<summary>show_settings · 显示目前所有的设置</summary>
+<summary><code>show_settings</code> · 显示目前所有的设置</summary>
 
 >
 
@@ -633,7 +633,7 @@
 ---
 </details>
 <details>
-<summary>change_img_type [type] · 切换图像辨识使用接口，默认为 <code>funCaptcha</code></summary>
+<summary><code>change_img_type</code> [type] · 切换图像辨识使用接口，默认为 <code>funCaptcha</code></summary>
 
 >
 
@@ -665,7 +665,7 @@
 ---
 </details>
 <details>
-<summary>img_retry_chance [number] · 图形验证码最大可重试次数，默认为 <code>3</code></summary>
+<summary><code>img_retry_chance</code> [number] · 图形验证码最大可重试次数，默认为 <code>3</code></summary>
 
 >
 
