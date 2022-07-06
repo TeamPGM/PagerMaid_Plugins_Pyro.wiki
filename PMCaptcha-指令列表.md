@@ -1,4 +1,4 @@
-版本: v2.2
+版本: v2.21
 
 <details>
 <summary><code>pmcaptcha</code> · 查询当前用户的验证状态</summary>
@@ -629,6 +629,46 @@
 
 
 别名/快捷命令: <code>settings</code>, <code>setting</code>
+
+---
+</details>
+<details>
+<summary><code>export_settings</code> · 导出目前 PMCaptcha 的设置</summary>
+
+>
+
+用法：<code>,pmcaptcha export_settings</code>
+
+导出目前 PMCaptcha 的设置
+
+请注意，此导出并不包括：
+
+- 封禁人数缓存
+
+- 白名单
+
+- 等待验证缓存
+
+
+别名/快捷命令: <code>export</code>, <code>export_setting</code>
+
+---
+</details>
+<details>
+<summary><code>import_settings</code> · 导入 PMCaptcha 的设置，对着设置文件回复即可</summary>
+
+>
+
+用法：<code>,pmcaptcha import_settings</code>
+
+导入 PMCaptcha 的设置，对着设置文件回复即可
+
+请注意，如果导出和导入的版本不一样可能会因为版本兼容问题
+
+导致有些设置可能会无法导入，届时将会提示
+
+
+别名/快捷命令: <code>import_setting</code>, <code>import</code>
 
 ---
 </details>
