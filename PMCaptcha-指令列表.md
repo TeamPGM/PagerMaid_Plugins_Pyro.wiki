@@ -633,13 +633,13 @@
 ---
 </details>
 <details>
-<summary><code>export_settings</code> · 导出目前 PMCaptcha 的设置</summary>
+<summary><code>export_settings</code> · 导出目前 <code>PMCaptcha</code> 的设置</summary>
 
 >
 
 用法：<code>,pmcaptcha export_settings</code>
 
-导出目前 PMCaptcha 的设置
+导出目前 <code>PMCaptcha</code> 的设置
 
 请注意，此导出并不包括：
 
@@ -655,13 +655,13 @@
 ---
 </details>
 <details>
-<summary><code>import_settings</code> · 导入 PMCaptcha 的设置，对着设置文件回复即可</summary>
+<summary><code>import_settings</code> · 导入 <code>PMCaptcha</code> 的设置，对着设置文件回复即可</summary>
 
 >
 
 用法：<code>,pmcaptcha import_settings</code>
 
-导入 PMCaptcha 的设置，对着设置文件回复即可
+导入 <code>PMCaptcha</code> 的设置，对着设置文件回复即可
 
 请注意，如果导出和导入的版本不一样可能会因为版本兼容问题
 
