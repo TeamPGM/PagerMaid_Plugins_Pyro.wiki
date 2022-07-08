@@ -1,4 +1,4 @@
-版本: v2.21
+版本: v2.22
 
 <details>
 <summary><code>pmcaptcha</code> · 查询当前用户的验证状态</summary>
@@ -363,13 +363,13 @@
 ---
 </details>
 <details>
-<summary><code>initiative</code> [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code></summary>
+<summary><code>initiative</code> [toggle] · 设置对主动进行对话的用户添加白名单，默认为 <code>开启</code></summary>
 
 >
 
 用法：<code>,pmcaptcha initiative [toggle]</code>
 
-设置对主动进行对话的用户添加白名单，默认为 <code>关闭</code>
+设置对主动进行对话的用户添加白名单，默认为 <code>开启</code>
 
 
 参数:
