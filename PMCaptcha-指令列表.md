@@ -1,4 +1,4 @@
-版本: v2.23
+版本: v2.24
 
 <details>
 <summary><code>pmcaptcha</code> · 查询当前用户的验证状态</summary>
